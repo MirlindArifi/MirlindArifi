@@ -1,4 +1,4 @@
-# Hi, I'm Mirlind 👋
+<h1 align="center">Hi, I'm Mirlind 👋</h1>
 
 I'm a **Web & Mobile Development graduate from Cacttus Education (2026)**, currently working toward a career in **Machine Learning and AI Engineering**.
 
